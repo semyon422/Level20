@@ -183,15 +183,6 @@ function BagFolders.GetOrCreateEmptyButton(parent, index)
 	button.BattlepayItemTexture:Hide()
 	button.BagIndicator:Hide()
 	button.JunkIcon:Hide()
-	button:SetItemButtonTexture(nil)
-	SetItemButtonDesaturated(button, false)
-
-	-- Mirrors ContainerFrameItemButtonMixin:Initialize for combined bag slots.
-	if not button.ItemSlotBackground then
-		button.ItemSlotBackground = button:CreateTexture(nil, "BACKGROUND", "ItemSlotBackgroundCombinedBagsTemplate", -6)
-		button.ItemSlotBackground:SetAllPoints(button)
-	end
-	button.ItemSlotBackground:Show()
 
 	button:SetScript("OnEnter", nil)
 	button:SetScript("OnLeave", nil)

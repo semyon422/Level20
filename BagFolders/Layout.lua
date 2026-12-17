@@ -408,7 +408,7 @@ local function RenderFolder(folder, itemsByPosition, cellState)
 			button.folderID = folder.id
 			button.cellIndex = cellIndex
 			button.itemGUID = item.guid
-			button:Initialize(item.bagID, item.slotID)
+			button:Initialize(folderFrame, item.bagID, item.slotID)
 			BagFolders.PositionCell(button, cellIndex)
 			button:Show()
 			BagFolders.UpdateItemButton(button)
